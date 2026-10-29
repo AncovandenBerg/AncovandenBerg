@@ -25,4 +25,4 @@ Most engagements start from the same place. Reporting is scattered, the source s
 be reported on, and nobody has two years to fix it. The parts I spend most of my time on are data
 integration, platform security, and coaching the people who have to run the thing after I leave.
  
-Certified on DP-700.
+Certified on DP-600 & DP-700.
