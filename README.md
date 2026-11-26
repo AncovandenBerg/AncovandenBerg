@@ -4,10 +4,9 @@
   <a href="[your-linkedin-UR](https://www.linkedin.com/in/anco-van-den-berg-362b2153)L">
     <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
   </a>
-  [![Website](https://img.shields.io/badge/workswithdata.com-1F6FEB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://workswithdata.com)
 </div>
 
-[![Website](https://img.shields.io/badge/practi--works.com-1F6FEB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://practi-works.com)
+ [![Website](https://img.shields.io/badge/workswithdata.com-1F6FEB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://workswithdata.com)
  
 **Solution Architect and Tech Lead @ delaware | Microsoft Fabric, Azure, Power BI**
  
